@@ -1,4 +1,4 @@
-class JunieAT8021 < Formula
+class JunieAT021 < Formula
   desc "Junie CLI"
   homepage "https://www.jetbrains.com/junie"
   url "https://github.com/JetBrains/junie/releases/download/802.1/junie-eap-802.1-macos-aarch64.zip"
